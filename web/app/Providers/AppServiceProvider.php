@@ -38,9 +38,9 @@ class AppServiceProvider extends ServiceProvider
 
         $customDomain = env('SHOP_CUSTOM_DOMAIN', null);
         Context::initialize(
-            env('SHOPIFY_API_KEY', 'not_defined'),
-            env('SHOPIFY_API_SECRET', 'not_defined'),
-            env('SCOPES', 'not_defined'),
+            config('shopify.shopify_api_key'),
+            config('shopify.shopify_api_secret'),
+            config('shopify.scopes'),
             $host,
             new DbSessionStorage(),
             ApiVersion::LATEST,

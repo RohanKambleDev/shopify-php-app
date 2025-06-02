@@ -27,4 +27,26 @@ return [
         "interval" => EnsureBilling::INTERVAL_ONE_TIME,
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Shopify App Client credentials - https://partners.shopify.com
+    |--------------------------------------------------------------------------
+    | Use these client credentials to access the Shopify API from your app.
+    | They're also available on the API access page.
+    */
+
+    'shopify_api_key' => env('SHOPIFY_API_KEY', ''), // Shopify API Key
+    'shopify_api_secret' => env('SHOPIFY_API_SECRET', ''), // Shopify API secret
+
+    /*
+    |--------------------------------------------------------------------------
+    | Shopify Scopes - https://shopify.dev/docs/api/usage/access-scopes
+    |--------------------------------------------------------------------------
+    | All apps need to request access to specific store data during the app authorization process
+    | Authorization is the process of giving permissions to apps. Users can authorize Shopify apps to access data in a store.
+    | For example, an app might be authorized to access orders and product data in a store.
+    */
+
+    'scopes' => env('SCOPES', ''),
+
 ];
